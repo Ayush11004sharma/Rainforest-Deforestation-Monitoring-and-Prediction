@@ -29,9 +29,12 @@ Thumbs.db
 # models/*.joblib
 # models/*.pkl
 
-# Reports
+# Reports & Presentations (keep local only)
 reports/*.png
 reports/*.html
+reports/*.pdf
+*.ppt
+*.pptx
 
 # Jupyter
 .ipynb_checkpoints/
